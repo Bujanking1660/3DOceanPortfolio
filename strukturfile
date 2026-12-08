@@ -1,0 +1,31 @@
+dive-portfolio/
+├─ public/
+│  └─ models/
+│     ├─ turtle/            (penyu)
+│     ├─ fish/              (3-5 ikan pilihan)
+│     ├─ coral/             (3-5 karang pilihan)
+│     ├─ underwater.glb     (versi yang sudah dikompres)
+│     └─ underwater_skybox.glb
+├─ src/
+│  ├─ main.jsx
+│  ├─ App.jsx               (Lenis, Canvas, susunan layer)
+│  ├─ index.css
+│  ├─ scroll.js             (state progress & velocity)
+│  ├─ components/
+│  │  ├─ Hud.jsx
+│  │  └─ sections/          (konten per zona, nanti)
+│  │     ├─ Hero.jsx
+│  │     ├─ About.jsx
+│  │     ├─ Skills.jsx
+│  │     ├─ Projects.jsx
+│  │     └─ Contact.jsx
+│  ├─ scene/
+│  │  ├─ Scene.jsx          (kamera, fog, cahaya)
+│  │  ├─ MarineSnow.jsx
+│  │  ├─ Turtle.jsx
+│  │  └─ zones/             (isi 3D tiap zona, nanti)
+│  └─ data/
+│     └─ projects.js        (daftar project: judul, deskripsi, link)
+├─ index.html
+├─ package.json
+└─ vite.config.js

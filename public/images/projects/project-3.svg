@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Coral Atlas preview">
+  <defs>
+    <radialGradient id="a" cx="0.3" cy="0.2" r="1">
+      <stop offset="0" stop-color="#0a4f66"/>
+      <stop offset="1" stop-color="#020a12"/>
+    </radialGradient>
+    <radialGradient id="b" cx="0.7" cy="0.7" r="0.8">
+      <stop offset="0" stop-color="#ff8f6b" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ff8f6b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#a)"/>
+  <rect width="1200" height="800" fill="url(#b)"/>
+  <g fill="#b6fbff">
+    <circle cx="220" cy="250" r="3"/><circle cx="280" cy="210" r="2"/>
+    <circle cx="340" cy="300" r="4"/><circle cx="410" cy="240" r="2.5"/>
+    <circle cx="470" cy="330" r="3"/><circle cx="530" cy="200" r="2"/>
+    <circle cx="600" cy="290" r="4"/><circle cx="680" cy="230" r="3"/>
+    <circle cx="750" cy="340" r="2.5"/><circle cx="820" cy="210" r="3.5"/>
+    <circle cx="900" cy="320" r="2"/><circle cx="960" cy="250" r="4"/>
+    <circle cx="300" cy="420" r="2"/><circle cx="380" cy="480" r="3"/>
+    <circle cx="500" cy="450" r="2.5"/><circle cx="620" cy="500" r="3"/>
+    <circle cx="740" cy="460" r="2"/><circle cx="860" cy="520" r="3.5"/>
+    <circle cx="980" cy="450" r="2.5"/>
+  </g>
+  <g fill="none" stroke="#ffb59c" stroke-opacity="0.35" stroke-width="3">
+    <path d="M300 800 C 300 680, 360 620, 330 520 C 300 430, 380 400, 360 340"/>
+    <path d="M340 800 C 360 700, 420 660, 400 560 C 380 480, 450 440, 430 380"/>
+    <path d="M470 380 C 470 340, 520 330, 520 290 C 520 250, 560 240, 560 210"/>
+  </g>
+  <g fill="none" stroke="#ffd0bf" stroke-opacity="0.5" stroke-width="2">
+    <circle cx="360" cy="320" r="46"/>
+    <circle cx="430" cy="370" r="28"/>
+    <circle cx="520" cy="280" r="18"/>
+  </g>
+</svg>

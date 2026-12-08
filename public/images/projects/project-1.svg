@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Abyssal Portfolio preview">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b5f8a"/>
+      <stop offset="0.55" stop-color="#07324f"/>
+      <stop offset="1" stop-color="#020a14"/>
+    </linearGradient>
+    <radialGradient id="b" cx="0.5" cy="0.15" r="0.8">
+      <stop offset="0" stop-color="#9ff3ff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#9ff3ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#021420"/>
+      <stop offset="1" stop-color="#0e6f7f" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#a)"/>
+  <rect width="1200" height="800" fill="url(#b)"/>
+  <g fill="none" stroke="#9ff3ff" stroke-opacity="0.22" stroke-width="2">
+    <path d="M150 620 Q 300 520 460 600 T 780 590 T 1080 620"/>
+    <path d="M80 690 Q 260 600 440 670 T 800 660 T 1140 690"/>
+    <path d="M220 560 Q 360 470 520 545 T 820 535 T 1040 560"/>
+  </g>
+  <g fill="#b6fbff" fill-opacity="0.75">
+    <circle cx="880" cy="300" r="4"/>
+    <circle cx="760" cy="360" r="3"/>
+    <circle cx="960" cy="380" r="2.5"/>
+    <circle cx="640" cy="300" r="2"/>
+    <circle cx="1020" cy="280" r="3.5"/>
+  </g>
+  <ellipse cx="600" cy="780" rx="640" ry="220" fill="url(#c)"/>
+</svg>

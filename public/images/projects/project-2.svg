@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Tide Tracker preview">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#072f4a"/>
+      <stop offset="1" stop-color="#020c16"/>
+    </linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#54e6ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#54e6ff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#54e6ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#a)"/>
+  <g stroke="#54e6ff" stroke-opacity="0.12" stroke-width="1">
+    <path d="M0 200H1200M0 320H1200M0 440H1200M0 560H1200M0 680H1200"/>
+    <path d="M200 0V800M400 0V800M600 0V800M800 0V800M1000 0V800"/>
+  </g>
+  <rect x="120" y="120" width="420" height="260" rx="18" fill="#0e4c68" fill-opacity="0.55" stroke="#54e6ff" stroke-opacity="0.3"/>
+  <rect x="590" y="120" width="490" height="260" rx="18" fill="#0e4c68" fill-opacity="0.35" stroke="#54e6ff" stroke-opacity="0.2"/>
+  <path d="M150 330 C 230 250, 280 360, 360 280 S 470 300, 520 210" fill="none" stroke="url(#b)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M150 360 C 250 320, 300 380, 390 330 S 480 340, 520 300" fill="none" stroke="#b6fbff" stroke-opacity="0.45" stroke-width="3"/>
+  <g fill="#54e6ff">
+    <rect x="140" y="440" width="120" height="230" rx="10" fill-opacity="0.25"/>
+    <rect x="290" y="500" width="120" height="170" rx="10" fill-opacity="0.4"/>
+    <rect x="440" y="470" width="120" height="200" rx="10" fill-opacity="0.3"/>
+    <rect x="590" y="540" width="120" height="130" rx="10" fill-opacity="0.2"/>
+    <rect x="740" y="430" width="120" height="240" rx="10" fill-opacity="0.35"/>
+    <rect x="890" y="500" width="120" height="170" rx="10" fill-opacity="0.22"/>
+  </g>
+  <circle cx="900" cy="250" r="70" fill="none" stroke="#b6fbff" stroke-opacity="0.5" stroke-width="6" stroke-dasharray="260 180"/>
+</svg>
